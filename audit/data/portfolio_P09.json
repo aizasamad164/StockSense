@@ -1,0 +1,146 @@
+{
+ "budget": 10000.0,
+ "risk_profile": "conservative",
+ "sectors": [
+  "technology",
+  "healthcare",
+  "renewable_energy",
+  "pharmaceuticals"
+ ],
+ "allocations": [
+  {
+   "ticker": "NVS",
+   "name": "Novartis AG",
+   "sector": "pharmaceuticals",
+   "price": 148.82,
+   "weight": 0.137845,
+   "amount": 1378.44,
+   "shares": 9.2625
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie Inc.",
+   "sector": "healthcare",
+   "price": 285.17,
+   "weight": 0.133247,
+   "amount": 1332.45,
+   "shares": 4.6725
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "sector": "technology",
+   "price": 130.97,
+   "weight": 0.104782,
+   "amount": 1047.81,
+   "shares": 8.0004
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck & Co., Inc.",
+   "sector": "healthcare",
+   "price": 136.02,
+   "weight": 0.1005,
+   "amount": 1004.99,
+   "shares": 7.3886
+  },
+  {
+   "ticker": "ABT",
+   "name": "Abbott Laboratories",
+   "sector": "healthcare",
+   "price": 104.93,
+   "weight": 0.096514,
+   "amount": 965.13,
+   "shares": 9.1979
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "technology",
+   "price": 452.15,
+   "weight": 0.083288,
+   "amount": 832.86,
+   "shares": 1.842
+  },
+  {
+   "ticker": "SNY",
+   "name": "Sanofi",
+   "sector": "pharmaceuticals",
+   "price": 51.56,
+   "weight": 0.066537,
+   "amount": 665.36,
+   "shares": 12.9047
+  },
+  {
+   "ticker": "BEP",
+   "name": "Brookfield Renewable Partners",
+   "sector": "renewable_energy",
+   "price": 36.37,
+   "weight": 0.058421,
+   "amount": 584.2,
+   "shares": 16.0629
+  },
+  {
+   "ticker": "GILD",
+   "name": "Gilead Sciences, Inc.",
+   "sector": "pharmaceuticals",
+   "price": 156.56,
+   "weight": 0.057747,
+   "amount": 577.45,
+   "shares": 3.6884
+  },
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy, Inc.",
+   "sector": "renewable_energy",
+   "price": 82.24,
+   "weight": 0.054926,
+   "amount": 549.25,
+   "shares": 6.6787
+  },
+  {
+   "ticker": "ORA",
+   "name": "Ormat Technologies, Inc.",
+   "sector": "renewable_energy",
+   "price": 89.05,
+   "weight": 0.044583,
+   "amount": 445.82,
+   "shares": 5.0065
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "technology",
+   "price": 282.49,
+   "weight": 0.03706,
+   "amount": 370.59,
+   "shares": 1.3119
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "technology",
+   "price": 120.46,
+   "weight": 0.02455,
+   "amount": 245.49,
+   "shares": 2.038
+  }
+ ],
+ "invested_amount": 9999.84,
+ "cash_left": 0.16,
+ "one_year_performance_pct": 19.97,
+ "projected_return": 1997.0,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "BMY": "no market data available",
+  "JNJ": "no market data available",
+  "LLY": "no market data available",
+  "PFE": "no market data available",
+  "SEDG": "no market data available",
+  "UNH": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 24.188,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

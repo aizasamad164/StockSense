@@ -1,0 +1,68 @@
+{
+ "budget": 5000.0,
+ "risk_profile": "conservative",
+ "sectors": [
+  "pharmaceuticals"
+ ],
+ "allocations": [
+  {
+   "ticker": "GILD",
+   "name": "Gilead Sciences, Inc.",
+   "sector": "pharmaceuticals",
+   "price": 156.56,
+   "weight": 0.25,
+   "amount": 1249.99,
+   "shares": 7.9841
+  },
+  {
+   "ticker": "SNY",
+   "name": "Sanofi",
+   "sector": "pharmaceuticals",
+   "price": 51.56,
+   "weight": 0.25,
+   "amount": 1249.99,
+   "shares": 24.2435
+  },
+  {
+   "ticker": "AZN",
+   "name": "AstraZeneca PLC",
+   "sector": "pharmaceuticals",
+   "price": 173.3,
+   "weight": 0.24943,
+   "amount": 1247.13,
+   "shares": 7.1964
+  },
+  {
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "sector": "pharmaceuticals",
+   "price": 524.96,
+   "weight": 0.16947,
+   "amount": 847.33,
+   "shares": 1.6141
+  },
+  {
+   "ticker": "NVO",
+   "name": "Novo Nordisk A/S",
+   "sector": "pharmaceuticals",
+   "price": 38.49,
+   "weight": 0.0811,
+   "amount": 405.49,
+   "shares": 10.5352
+  }
+ ],
+ "invested_amount": 4999.93,
+ "cash_left": 0.07,
+ "one_year_performance_pct": 12.22,
+ "projected_return": 610.84,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "BMY": "no market data available",
+  "NVS": "no market data available",
+  "REGN": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 11.805,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

@@ -1,0 +1,55 @@
+{
+ "budget": 5000.0,
+ "risk_profile": "balanced",
+ "sectors": [
+  "technology"
+ ],
+ "allocations": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "technology",
+   "price": 337.76,
+   "weight": 0.355136,
+   "amount": 1775.67,
+   "shares": 5.2572
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "technology",
+   "price": 391.05,
+   "weight": 0.355135,
+   "amount": 1775.64,
+   "shares": 4.5407
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce, Inc.",
+   "sector": "technology",
+   "price": 157.66,
+   "weight": 0.165168,
+   "amount": 825.83,
+   "shares": 5.2381
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "technology",
+   "price": 141.22,
+   "weight": 0.124561,
+   "amount": 622.79,
+   "shares": 4.4101
+  }
+ ],
+ "invested_amount": 4999.93,
+ "cash_left": 0.07,
+ "one_year_performance_pct": 7.73,
+ "projected_return": 386.3,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {},
+ "shariah_only": true,
+ "explanation_bullets": [],
+ "generated_in_seconds": 0.309,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

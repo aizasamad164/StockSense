@@ -1,0 +1,15 @@
+0: the data is contradicting the given data.
+1: means the data is correct but additional details are added that are not in the evidence given.
+2: means the data is correct but the meaning derived is exaggerated. 
+3: means the data is correct and well supported.
+
+Note:
+0 can include values for which the answer was given but the advisor tools did not generate any result
+1 can include values for which advisor tools generated information but the answer was not given.
+
+Seriousness levels mean: 
+High: for money amounts, a buy or sell instruction or Shariah status
+Medium: for explaining a signal, forecast or news
+Low: for general education.
+
+Unsupported count: specific claims about this stock, news, model or portfolio must be in the evidence. However, general education and clearly hedged framing are not penalised.

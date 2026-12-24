@@ -1,0 +1,66 @@
+{
+ "budget": 2000.0,
+ "risk_profile": "balanced",
+ "sectors": [
+  "pharmaceuticals"
+ ],
+ "allocations": [
+  {
+   "ticker": "NVS",
+   "name": "Novartis AG",
+   "sector": "pharmaceuticals",
+   "price": 148.82,
+   "weight": 0.349997,
+   "amount": 699.98,
+   "shares": 4.7036
+  },
+  {
+   "ticker": "GILD",
+   "name": "Gilead Sciences, Inc.",
+   "sector": "pharmaceuticals",
+   "price": 156.56,
+   "weight": 0.349996,
+   "amount": 699.97,
+   "shares": 4.471
+  },
+  {
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "sector": "pharmaceuticals",
+   "price": 524.96,
+   "weight": 0.207708,
+   "amount": 415.4,
+   "shares": 0.7913
+  },
+  {
+   "ticker": "AZN",
+   "name": "AstraZeneca PLC",
+   "sector": "pharmaceuticals",
+   "price": 173.3,
+   "weight": 0.068479,
+   "amount": 136.94,
+   "shares": 0.7902
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "sector": "pharmaceuticals",
+   "price": 1029.9,
+   "weight": 0.02382,
+   "amount": 47.58,
+   "shares": 0.0462
+  }
+ ],
+ "invested_amount": 1999.87,
+ "cash_left": 0.13,
+ "one_year_performance_pct": 20.17,
+ "projected_return": 403.28,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "BMY": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 11.3,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

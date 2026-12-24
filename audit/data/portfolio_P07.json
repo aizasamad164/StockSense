@@ -1,0 +1,67 @@
+{
+ "budget": 10000.0,
+ "risk_profile": "balanced",
+ "sectors": [
+  "renewable_energy"
+ ],
+ "allocations": [
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy, Inc.",
+   "sector": "renewable_energy",
+   "price": 82.24,
+   "weight": 0.349996,
+   "amount": 3499.95,
+   "shares": 42.5578
+  },
+  {
+   "ticker": "BEP",
+   "name": "Brookfield Renewable Partners",
+   "sector": "renewable_energy",
+   "price": 36.37,
+   "weight": 0.268627,
+   "amount": 2686.26,
+   "shares": 73.8595
+  },
+  {
+   "ticker": "ORA",
+   "name": "Ormat Technologies, Inc.",
+   "sector": "renewable_energy",
+   "price": 89.05,
+   "weight": 0.214198,
+   "amount": 2141.97,
+   "shares": 24.0536
+  },
+  {
+   "ticker": "CWEN",
+   "name": "Clearway Energy, Inc.",
+   "sector": "renewable_energy",
+   "price": 32.46,
+   "weight": 0.134689,
+   "amount": 1346.88,
+   "shares": 41.4938
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar, Inc.",
+   "sector": "renewable_energy",
+   "price": 149.51,
+   "weight": 0.03249,
+   "amount": 324.88,
+   "shares": 2.173
+  }
+ ],
+ "invested_amount": 9999.94,
+ "cash_left": 0.06,
+ "one_year_performance_pct": 8.92,
+ "projected_return": 891.51,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "RUN": "no market data available",
+  "SEDG": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 11.742,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

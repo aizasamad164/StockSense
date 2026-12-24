@@ -1,0 +1,68 @@
+{
+ "budget": 2000.0,
+ "risk_profile": "conservative",
+ "sectors": [
+  "technology"
+ ],
+ "allocations": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "technology",
+   "price": 337.76,
+   "weight": 0.25,
+   "amount": 499.98,
+   "shares": 1.4803
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "sector": "technology",
+   "price": 130.97,
+   "weight": 0.25,
+   "amount": 499.99,
+   "shares": 3.8176
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "technology",
+   "price": 282.49,
+   "weight": 0.25,
+   "amount": 499.97,
+   "shares": 1.7699
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "technology",
+   "price": 205.09,
+   "weight": 0.19997,
+   "amount": 399.92,
+   "shares": 1.95
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "technology",
+   "price": 391.05,
+   "weight": 0.05003,
+   "amount": 100.03,
+   "shares": 0.2558
+  }
+ ],
+ "invested_amount": 1999.89,
+ "cash_left": 0.11,
+ "one_year_performance_pct": 16.53,
+ "projected_return": 330.49,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "CRM": "no market data available",
+  "MSFT": "no market data available",
+  "ORCL": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 16.456,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}

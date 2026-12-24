@@ -1,0 +1,54 @@
+{
+ "budget": 5000.0,
+ "risk_profile": "balanced",
+ "sectors": [
+  "healthcare"
+ ],
+ "allocations": [
+  {
+   "ticker": "MRK",
+   "name": "Merck & Co., Inc.",
+   "sector": "healthcare",
+   "price": 136.02,
+   "weight": 0.35,
+   "amount": 1749.99,
+   "shares": 12.8657
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "sector": "healthcare",
+   "price": 712.39,
+   "weight": 0.35,
+   "amount": 1749.98,
+   "shares": 2.4565
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical, Inc.",
+   "sector": "healthcare",
+   "price": 417.49,
+   "weight": 0.3,
+   "amount": 1499.99,
+   "shares": 3.5929
+  }
+ ],
+ "invested_amount": 4999.96,
+ "cash_left": 0.04,
+ "one_year_performance_pct": 16.27,
+ "projected_return": 813.51,
+ "price_data_as_of": "2026-12-18",
+ "skipped_tickers": {
+  "ABBV": "no market data available",
+  "ABT": "no market data available",
+  "AMGN": "no market data available",
+  "JNJ": "no market data available",
+  "LLY": "no market data available",
+  "PFE": "no market data available",
+  "UNH": "no market data available"
+ },
+ "shariah_only": false,
+ "explanation_bullets": [],
+ "generated_in_seconds": 18.79,
+ "disclaimer": "This output is an educational simulation only and does not constitute regulated financial advice."
+}
